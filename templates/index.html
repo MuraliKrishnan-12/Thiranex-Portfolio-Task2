@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio of a Computer Science student showcasing skills, projects and contact information.">
+
+    <meta name="author" content="Murali Krishnan">
+
+    <title>Murali Krishnan | Portfolio</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header>
+    <button id="theme-toggle" type="button">
+    🌙 Dark Mode    
+    </button>
+        <h1>Murali Krishnan</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="{{ url_for('home') }}" aria-current="page">Home</a></li>
+                <li><a href="{{ url_for('about') }}">About</a></li>
+                <li><a href="{{ url_for('projects') }}">Projects</a></li>
+                <li><a href="{{ url_for('contact') }}">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">Welcome to My Portfolio</h2>
+
+            <p>
+                Hello! I am Murali Krishnan, a Computer Science student
+                interested in web development and technology.
+            </p>
+
+            <p>
+                I enjoy learning new skills and building useful projects.
+            </p>
+
+            <a href="{{ url_for('about') }}">Learn More About Me</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Murali Krishnan. All rights reserved.</p>
+    </footer>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
