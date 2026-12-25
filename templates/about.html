@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn more about Murali Krishnan, a Computer Science student.">
+    <meta name="author" content="Murali Krishnan">
+
+    <title>About Me | Murali Krishnan</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header>
+        <button id="theme-toggle" type="button">
+    🌙 Dark Mode
+</button>
+        <h1>About Me</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="{{ url_for('about') }}" aria-current="page">About</a></li>
+                <li><a href="{{ url_for('projects') }}">Projects</a></li>
+                <li><a href="{{ url_for('contact') }}">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section aria-labelledby="about-heading">
+            <h2 id="about-heading">Who Am I?</h2>
+
+            <p>
+                I am currently pursuing a B.Sc. Computer Science
+                degree at The Madura College.
+            </p>
+
+            <p>
+                I have completed an internship in MERN Stack
+                and I am currently developing my web development skills.
+            </p>
+        </section>
+
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Python</li>
+                <li>JavaScript - Learning</li>
+                <li>Basic Web Development</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Murali Krishnan. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
